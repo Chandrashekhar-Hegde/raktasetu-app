@@ -20,7 +20,7 @@
     "@capacitor/ios": "^8.4.1",
     "@capacitor/splash-screen": "^8.0.2",
     "@capacitor/status-bar": "^8.0.4",
-    "axios": "^1.7.2",
+    "axios": "^1.22.0",
     "html5-qrcode": "^2.3.8",
     "leaflet": "^1.9.4",
     "lucide-react": "^1.52.0",
